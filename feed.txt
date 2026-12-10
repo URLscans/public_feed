@@ -4260,11 +4260,6 @@ https://0gjsdga1.eu
 https://0gk.lake-ray.ru
 https://0glabs.app-networks.com
 https://0glabs.app-request.com
-https://0glabs.app-senc.com
-https://0glabs.app-v2.com
-https://0glabs.app-valid.com
-https://0glabs.app-verif.com
-https://0glabs.network-app.cloud
 https://1inch-extension.vercel.app/
 https://1x0.is/
 https://ancientgame.base44.app/login
@@ -4321,6 +4316,7 @@ https://keplrwallet.app/cdn-cgi/phish-bypass?atok=Dgb7y70y7aLukMcHLHq9KtHpC9SCa.
 https://kmjinda.com/?email=ing@twlife.com.tw&token=fucbgOJfGRONj0mMcxj5NECp
 https://lens-connect.pages.dev/wallet
 https://logincardshiipmoney.com
+https://logincardshiipmoney.com/
 https://myrecoverid.help/
 https://myrecoverid.help/myrecoveryds.help/
 https://myrecoverid.help/public_html/
@@ -4329,6 +4325,9 @@ https://nortbank.com
 https://notbank-exchange.pages.dev
 https://notbank.help
 https://notbank.support
+https://notbannk.foxg.eu.cc/
+https://notbannk.foxg.eu.cc/?__cf_chl_tk=ClUkdwkl-Oc2sLPyP6pOZRjuZH34LKy_-6zL_IX3MiIX47vQgTqxOXk7zOidsG-UOyYjlWQIFqxuSimxrovbrNXNhtf-iQYZl6eW9EtM95i2h-khbVGaWsYJi4gZLi_VHZ6PslEKX8SkB8AyxI19x5gTHyrvCA4NurBee5jpdvj4qjqFI1RT
+https://notbannk.foxg.eu.cc/?id=A1
 https://phisheys.com
 https://polyfill.io
 https://pub-0d275574d47649ed9944322d102ec15d.r2.dev/
